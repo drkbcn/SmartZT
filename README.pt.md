@@ -5,11 +5,7 @@
 [![Última versão](https://img.shields.io/github/v/release/drkbcn/SmartZT)](https://github.com/drkbcn/SmartZT/releases/latest)
 [![Transferências](https://img.shields.io/github/downloads/drkbcn/SmartZT/total)](https://github.com/drkbcn/SmartZT/releases)
 
-Uma app não oficial para motas Zontes, criada para substituir a app do
-fabricante por algo mais rápido e fiável. Comunica com a câmara (DVR) da mota
-por Wi-Fi e com o seu módulo keyless PKE por Bluetooth Low Energy. Funciona em
-Android e, desde a 2.1, em iPhone e iPad com uma primeira **versão iOS em
-testes** (ver [iOS (em testes)](#ios-em-testes)).
+Uma aplicação não oficial para motas Zontes. Liga-se ao DVR por Wi-Fi e ao módulo PKE por Bluetooth Low Energy. Funciona em Android, iPhone e iPad.
 
 | Mota | Câmara | Combustível | Ecrã | Definições | Sobre |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -29,11 +25,12 @@ O tema claro, escuro ou do sistema escolhe-se em **Definições › Tema**.
   traseira do DVR, e reprodu-los na app.
 - **Combustível**: um registo de abastecimentos com estatísticas de consumo e
   gráficos ao longo do tempo.
-- **Ecrã**: o estado do painel (TFT) e duas formas de o usar:
+- **Ecrã**: o estado do painel (TFT) e formas de o usar:
   - **Duplicação de ecrã**: envia o ecrã do telemóvel para o painel da mota
-    por Wi-Fi Direct, com taxa de fotogramas e bitrate ajustáveis.
-  - **Android Auto** *(experimental)*: mostra o Android Auto no painel, para
+    por Wi-Fi, com taxa de fotogramas e bitrate ajustáveis.
+  - **Android Auto**: mostra o Android Auto no painel, para
     apps de mapas e música como o Waze ou o Spotify. Mais detalhes abaixo.
+  - **CarPlay** (iOS): projeta o CarPlay no painel e permite controlá-lo no telefone.
 - **Definições da mota**: lê e altera parâmetros guardados na MCU da mota
   (método da chave, tempo de bloqueio automático, alarme ESS, alarme do travão
   de mão, etc.).
@@ -48,7 +45,7 @@ O tema claro, escuro ou do sistema escolhe-se em **Definições › Tema**.
   **Definições › Sobre** também mostra as notas de cada versão. As versões
   Android nunca expiram.
 
-## Android Auto (experimental)
+## Android Auto
 
 O telemóvel funciona como a unidade principal do carro: a imagem do Android
 Auto é recodificada para o painel e os toques no painel são-lhe devolvidos. O
@@ -69,30 +66,15 @@ som das indicações de navegação e a música continuam a sair pelo telemóvel
   separador Ecrã. Os tamanhos maiores gastam mais CPU e bateria.
 - Os botões do guiador não são suportados: estas motas não os enviam.
 
-Não foi testado em todos os telemóveis nem em todas as versões do Android
-Auto, por isso podem existir problemas.
+## CarPlay no iOS
 
-## iOS (em testes)
+Com iOS 16 ou posterior, o SmartZT pode projetar o CarPlay no painel através do Wi-Fi da mota. Guarda as credenciais do QR, liga-te ao Wi-Fi da mota quando solicitado e escolhe **CarPlay → TFT** no separador Ecrã. **CarPlay no telefone** abre uma vista tátil da mesma sessão; o botão de fechar termina a ligação. O botão de partilha da área de CarPlay permite enviar o registo de diagnóstico.
 
-O SmartZT 2.1 é a primeira versão para iPhone e iPad. Está **em testes**:
-podem existir problemas, e agradeço que comuniques o que não funciona.
+## iOS
 
-- **A duplicação de ecrã no iOS está numa fase muito inicial.** Pode não
-  arrancar, ou não mostrar imagem, em alguns telemóveis e painéis. Se falhar,
-  partilha o registo da duplicação (botão de partilhar no cartão do painel, no
-  separador Ecrã) e anexa-o a um
-  [problema](https://github.com/drkbcn/SmartZT/issues).
-- **Funciona no iOS:** Mota (trancar, destrancar, assento, tampa do depósito,
-  luz ambiente, tensão da bateria), Câmara (vídeos e fotos do DVR),
-  Combustível, Garagem, Definições da mota, configuração por QR e
-  exportar/importar configuração.
-- **Não disponível no iOS:** Android Auto, o HUD de navegação, a camada de
-  proteção do ecrã e os widgets do ecrã principal. O iOS não tem Wi-Fi Direct,
-  por isso ligas-te à mão ao Wi-Fi do DVR na app Definições do iOS; o SmartZT
-  mostra-te o nome e a palavra-passe da rede.
-- **Requisitos:** iOS 15 ou posterior (a duplicação de ecrã precisa do iOS 16
-  ou posterior), um Apple ID (serve um gratuito) e um computador com Windows,
-  macOS ou Linux para instalar a app.
+- Estão disponíveis Moto, Câmara, Combustível, Garagem, definições da mota, configuração por QR, importação e exportação, duplicação de ecrã e CarPlay.
+- Android Auto, HUD de navegação e Wi-Fi Direct não estão disponíveis no iOS. Se solicitado, liga o iPhone ao Wi-Fi do DVR nas Definições. A duplicação de ecrã no iOS não aceita toques a partir do painel; a vista CarPlay no telefone é tátil.
+- É necessário iOS 15 ou posterior; a duplicação e o CarPlay exigem iOS 16 ou posterior. A instalação requer um Apple ID e um computador.
 
 ### Instalação em iPhone ou iPad (sideloading)
 
@@ -223,6 +205,10 @@ Este repositório não aloja o código-fonte, apenas versões assinadas.
 
 Inglês, espanhol, italiano, português, francês, alemão, grego, búlgaro e
 ucraniano. (O grego, o ucraniano e o búlgaro usam o tipo de letra do sistema.)
+
+## Agradecimentos
+
+Obrigado a **crevi666** por testar o CarPlay durante o desenvolvimento.
 
 ## Aviso
 

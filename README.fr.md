@@ -5,12 +5,7 @@
 [![Dernière version](https://img.shields.io/github/v/release/drkbcn/SmartZT)](https://github.com/drkbcn/SmartZT/releases/latest)
 [![Téléchargements](https://img.shields.io/github/downloads/drkbcn/SmartZT/total)](https://github.com/drkbcn/SmartZT/releases)
 
-Une application non officielle pour les motos Zontes, conçue pour remplacer
-celle du constructeur par quelque chose de plus rapide et plus fiable. Elle
-communique avec la caméra embarquée (DVR) de la moto en Wi-Fi et avec son
-module keyless PKE en Bluetooth Low Energy. Elle fonctionne sur Android et,
-depuis la 2.1, sur iPhone et iPad avec une première **version iOS en test**
-(voir [iOS (en test)](#ios-en-test)).
+Une application non officielle pour les motos Zontes. Elle se connecte au DVR en Wi-Fi et au module PKE en Bluetooth Low Energy. Elle fonctionne sur Android, iPhone et iPad.
 
 | Moto | Caméra | Carburant | Écran | Réglages | À propos |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -30,13 +25,14 @@ Le thème clair, sombre ou système se choisit dans **Réglages › Thème**.
   arrière du DVR, et les lit dans l'application.
 - **Carburant** : un journal des pleins avec des statistiques de consommation
   et des graphiques dans le temps.
-- **Écran** : l'état du tableau de bord (TFT) et deux façons de l'utiliser :
+- **Écran** : l'état du tableau de bord (TFT) et différentes façons de l'utiliser :
   - **Duplication d'écran** : diffuse l'écran du téléphone sur le tableau de
-    bord de la moto en Wi-Fi Direct, avec fréquence d'images et débit
+    bord de la moto en Wi-Fi, avec fréquence d'images et débit
     réglables.
-  - **Android Auto** *(expérimental)* : affiche Android Auto sur le tableau de
+  - **Android Auto** : affiche Android Auto sur le tableau de
     bord, pour des applications de cartes et de musique comme Waze ou Spotify.
     Détails plus bas.
+  - **CarPlay** (iOS) : projette CarPlay sur le tableau de bord et permet de le contrôler depuis le téléphone.
 - **Réglages du véhicule** : lit et modifie les paramètres enregistrés dans le
   MCU de la moto (mode de clé, délai de verrouillage automatique, alarme ESS,
   alarme de frein à main, etc.).
@@ -51,7 +47,7 @@ Le thème clair, sombre ou système se choisit dans **Réglages › Thème**.
   reporter ou ignorer une version. **Réglages › À propos** affiche aussi les
   notes de chaque version. Les versions Android n'expirent jamais.
 
-## Android Auto (expérimental)
+## Android Auto
 
 Le téléphone joue le rôle de l'autoradio de la voiture : l'image d'Android Auto
 est réencodée pour le tableau de bord et les appuis sur le tableau de bord lui
@@ -74,31 +70,15 @@ casque).
 - Les boutons du guidon ne sont pas pris en charge : ces motos ne les envoient
   pas.
 
-Il n'a pas été validé sur tous les téléphones ni sur toutes les versions
-d'Android Auto, attendez-vous donc à quelques imperfections.
+## CarPlay sur iOS
 
-## iOS (en test)
+Avec iOS 16 ou version ultérieure, SmartZT peut projeter CarPlay sur le tableau de bord via le Wi-Fi de la moto. Enregistrez les identifiants du QR, connectez-vous au Wi-Fi de la moto lorsque cela est demandé, puis choisissez **CarPlay → TFT** dans l’onglet Écran. **CarPlay sur le téléphone** ouvre une vue tactile de la même session ; son bouton de fermeture met fin à la connexion. Le bouton de partage de la carte CarPlay permet d’envoyer le journal de diagnostic.
 
-SmartZT 2.1 est la première version pour iPhone et iPad. Elle est **en
-test** : attendez-vous à des imperfections, et merci de signaler ce qui ne
-fonctionne pas.
+## iOS
 
-- **La duplication d'écran sur iOS en est à un stade très précoce.** Sur
-  certains téléphones et tableaux de bord, elle peut ne pas démarrer ou ne pas
-  afficher d'image. En cas d'échec, partagez le journal de duplication (bouton
-  de partage sur la carte du tableau de bord, dans l'onglet Écran) et
-  joignez-le à un [ticket](https://github.com/drkbcn/SmartZT/issues).
-- **Fonctionne sur iOS :** Moto (verrouillage, déverrouillage, selle, bouchon
-  du réservoir, éclairage d'ambiance, tension de la batterie), Caméra (vidéos
-  et photos du DVR), Carburant, Garage, Réglages du véhicule, configuration
-  par QR et export/import de la configuration.
-- **Non disponible sur iOS :** Android Auto, le HUD de navigation, la couche
-  de protection d'écran et les widgets de l'écran d'accueil. Le Wi-Fi Direct
-  n'existe pas sur iOS : vous rejoignez donc le Wi-Fi du DVR à la main dans
-  l'app Réglages d'iOS ; SmartZT vous indique son nom et son mot de passe.
-- **Prérequis :** iOS 15 ou ultérieur (la duplication d'écran nécessite
-  iOS 16 ou ultérieur), un identifiant Apple (un compte gratuit suffit) et un
-  ordinateur sous Windows, macOS ou Linux pour installer l'application.
+- Moto, Caméra, Carburant, Garage, réglages du véhicule, configuration par QR, import/export, duplication d’écran et CarPlay sont disponibles.
+- Android Auto, le HUD de navigation et Wi-Fi Direct ne sont pas disponibles sur iOS. Si nécessaire, connectez l’iPhone au Wi-Fi du DVR dans Réglages. La duplication d’écran iOS ne prend pas en charge les touches depuis le tableau de bord ; la vue CarPlay sur le téléphone est tactile.
+- iOS 15 ou version ultérieure est requis ; la duplication d’écran et CarPlay nécessitent iOS 16 ou version ultérieure. L’installation nécessite un identifiant Apple et un ordinateur.
 
 ### Installation sur iPhone ou iPad (sideloading)
 
@@ -235,6 +215,10 @@ Ce dépôt n'héberge pas le code source, seulement des versions signées.
 Anglais, espagnol, italien, portugais, français, allemand, grec, bulgare et
 ukrainien. (Le grec, l'ukrainien et le bulgare utilisent la police du
 système.)
+
+## Remerciements
+
+Merci à **crevi666** pour ses tests de CarPlay pendant son développement.
 
 ## Avertissement
 

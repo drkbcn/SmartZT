@@ -8,8 +8,7 @@
 An unofficial companion app for Zontes motorcycles, built to replace the
 manufacturer's own app with something faster and more reliable. It talks to the
 bike's onboard DVR over Wi-Fi and to its PKE keyless module over Bluetooth Low
-Energy. It runs on Android and, since 2.1, on iPhone and iPad as a first
-**iOS build in testing** (see [iOS (testing)](#ios-testing)).
+Energy. It runs on Android, iPhone and iPad.
 
 | Moto | Camera | Fuel | Screen | Settings | About |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -27,11 +26,13 @@ Light, dark or system theme can be chosen in **Settings › Theme**.
 - **Camera** — lists and downloads front/rear DVR videos and photos, and plays
   them back in-app.
 - **Fuel** — a fill-up log with consumption stats and charts over time.
-- **Screen** — the dashboard (TFT) status and two ways to use it:
+- **Screen** — the dashboard (TFT) status and ways to use it:
   - **Screen mirroring**: casts the phone's screen to the bike's dashboard
-    over Wi-Fi Direct, with adjustable frame rate and bitrate.
-  - **Android Auto** *(experimental)*: runs Android Auto on the dashboard, for
+    over Wi-Fi, with adjustable frame rate and bitrate.
+  - **Android Auto** (Android): runs Android Auto on the dashboard, for
     maps and music apps such as Waze or Spotify. See below.
+  - **CarPlay** (iOS): projects CarPlay to the dashboard and offers a
+    touch-enabled viewer on the iPhone. See below.
 - **Vehicle settings** — reads and writes parameters stored on the bike's MCU
   (key method, auto-lock timeout, ESS alarm, handbrake alarm, etc.).
 - **Garage** — manage more than one motorcycle and switch between them.
@@ -43,7 +44,7 @@ Light, dark or system theme can be chosen in **Settings › Theme**.
   and lets you download, postpone or skip a version. **Settings › About** also
   shows the release notes. Android builds never expire.
 
-## Android Auto (experimental)
+## Android Auto
 
 The phone acts as the car's head unit: Android Auto's picture is re-encoded to
 the dashboard and touches on the dashboard are sent back to it. The sound of
@@ -62,29 +63,23 @@ Bluetooth helmet).
   tab. Larger sizes cost more CPU and battery.
 - Handlebar buttons are not supported: these bikes do not send them.
 
-It has not been validated on every phone or Android Auto version, so expect
-rough edges.
+## CarPlay on iOS
 
-## iOS (testing)
+On iOS 16 or later, SmartZT can project CarPlay to the dashboard over the
+bike's Wi-Fi. Save the bike's QR credentials, join its Wi-Fi when prompted,
+and choose **CarPlay → TFT** on the Screen tab. **CarPlay on phone** opens a
+touch-enabled view of the same session; use its close button to stop the session. The share button on the CarPlay card exports diagnostics if needed.
 
-SmartZT 2.1 is the first build for iPhone and iPad. It is **in testing**:
-expect rough edges, and please report what does not work.
+## iOS
 
-- **Screen mirroring on iOS is at a very early stage.** It may not start, or
-  may not show a picture, on some phones and dashboards. If it fails, share
-  the mirroring log (share button on the dashboard card in the Screen tab)
-  and attach it to an
-  [issue](https://github.com/drkbcn/SmartZT/issues).
-- **Works on iOS:** Moto (lock, unlock, seat, fuel cap, ambient light, battery
-  voltage), Camera (DVR videos and photos), Fuel, Garage, Vehicle settings,
-  QR setup and config export/import.
-- **Not available on iOS:** Android Auto, the navigation HUD, the screen
-  protection overlay and home-screen widgets. Wi-Fi Direct does not exist on
-  iOS, so you join the DVR's Wi-Fi by hand in the iOS Settings app; SmartZT
-  shows its name and password.
-- **Requirements:** iOS 15 or later (screen mirroring needs iOS 16 or later),
-  an Apple ID (a free one works) and a computer with Windows, macOS or Linux
-  to install the app.
+- **Works on iOS:** Moto, Camera, Fuel, Garage, Vehicle settings, QR setup,
+  config export/import, screen mirroring and CarPlay.
+- **Not available on iOS:** Android Auto, the navigation HUD and Wi-Fi Direct.
+  Join the DVR's Wi-Fi in iOS Settings if prompted; SmartZT shows its name and
+  password. Touch from the dashboard is not available for iOS screen
+  mirroring; the CarPlay viewer on the phone supports touch.
+- **Requirements:** iOS 15 or later; screen mirroring and CarPlay require iOS
+  16 or later. Installation requires an Apple ID and a computer.
 
 ### Installing on iPhone or iPad (sideloading)
 
@@ -205,6 +200,10 @@ This repository does not host the source code — only signed builds.
 
 English, Spanish, Italian, Portuguese, French, German, Greek, Bulgarian and
 Ukrainian. (Greek, Ukrainian and Bulgarian use the system font.)
+
+## Acknowledgements
+
+Thanks to **crevi666** for testing CarPlay throughout its development.
 
 ## Disclaimer
 

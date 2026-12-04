@@ -5,12 +5,7 @@
 [![Neueste Version](https://img.shields.io/github/v/release/drkbcn/SmartZT)](https://github.com/drkbcn/SmartZT/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/drkbcn/SmartZT/total)](https://github.com/drkbcn/SmartZT/releases)
 
-Eine inoffizielle App für Zontes-Motorräder, gebaut, um die App des
-Herstellers durch etwas Schnelleres und Zuverlässigeres zu ersetzen. Sie
-spricht per WLAN mit der Bordkamera (DVR) des Motorrads und per Bluetooth Low
-Energy mit seinem Keyless-Modul PKE. Sie läuft auf Android und seit 2.1 als
-erste **iOS-Version im Test** auch auf iPhone und iPad (siehe
-[iOS (im Test)](#ios-im-test)).
+Eine inoffizielle App für Zontes-Motorräder. Sie verbindet sich per WLAN mit dem DVR und per Bluetooth Low Energy mit dem PKE-Modul. Sie läuft auf Android, iPhone und iPad.
 
 | Motorrad | Kamera | Tanken | Bildschirm | Einstellungen | Über |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -30,11 +25,12 @@ Helles, dunkles oder System-Design wählst du unter **Einstellungen › Design**
   auf, lädt sie herunter und spielt sie in der App ab.
 - **Tanken**: ein Tankbuch mit Verbrauchsstatistiken und Diagrammen über die
   Zeit.
-- **Bildschirm**: der Status des Cockpits (TFT) und zwei Arten, es zu nutzen:
-  - **Bildschirmspiegelung**: überträgt den Handybildschirm per Wi-Fi Direct
+- **Bildschirm**: der Status des Cockpits (TFT) und Möglichkeiten, es zu nutzen:
+  - **Bildschirmspiegelung**: überträgt den Handybildschirm per Wi-Fi
     auf das Cockpit des Motorrads, mit einstellbarer Bildrate und Bitrate.
-  - **Android Auto** *(experimentell)*: zeigt Android Auto im Cockpit an, für
+  - **Android Auto**: zeigt Android Auto im Cockpit an, für
     Karten- und Musik-Apps wie Waze oder Spotify. Details weiter unten.
+  - **CarPlay** (iOS): zeigt CarPlay im Cockpit und erlaubt die Bedienung über das Telefon.
 - **Fahrzeugeinstellungen**: liest und ändert Parameter, die in der MCU des
   Motorrads gespeichert sind (Schlüsselmethode, Zeit bis zur automatischen
   Sperre, ESS-Alarm, Handbremsalarm usw.).
@@ -49,7 +45,7 @@ Helles, dunkles oder System-Design wählst du unter **Einstellungen › Design**
   überspringen. **Einstellungen › Über** zeigt auch die Versionshinweise.
   Android-Versionen laufen nie ab.
 
-## Android Auto (experimentell)
+## Android Auto
 
 Das Handy übernimmt die Rolle des Autoradios: das Bild von Android Auto wird
 für das Cockpit neu kodiert, und Berührungen im Cockpit werden zurückgeschickt.
@@ -70,30 +66,15 @@ ein Bluetooth-Headset im Helm).
   Bildschirm. Größere Auflösungen kosten mehr CPU und Akku.
 - Lenkertasten werden nicht unterstützt: diese Motorräder senden sie nicht.
 
-Es wurde nicht mit jedem Handy und jeder Android-Auto-Version getestet, also
-rechne mit kleinen Macken.
+## CarPlay auf iOS
 
-## iOS (im Test)
+Ab iOS 16 kann SmartZT CarPlay über das WLAN des Motorrads auf das Cockpit übertragen. Speichere die Zugangsdaten aus dem QR-Code, verbinde dich nach Aufforderung mit dem Motorrad-WLAN und wähle **CarPlay → TFT** im Reiter Bildschirm. **CarPlay auf dem Telefon** öffnet eine berührbare Ansicht derselben Sitzung; die Schließen-Schaltfläche beendet die Verbindung. Über die Teilen-Schaltfläche der CarPlay-Karte lässt sich das Diagnoseprotokoll senden.
 
-SmartZT 2.1 ist die erste Version für iPhone und iPad. Sie ist **im Test**:
-rechne mit kleinen Macken und melde bitte, was nicht funktioniert.
+## iOS
 
-- **Die Bildschirmspiegelung auf iOS ist noch in einem sehr frühen Stadium.**
-  Auf manchen Handys und Cockpits startet sie eventuell nicht oder zeigt kein
-  Bild. Wenn sie fehlschlägt, teile das Spiegelungsprotokoll (Teilen-Button auf
-  der Cockpit-Karte im Tab Bildschirm) und hänge es an ein
-  [Issue](https://github.com/drkbcn/SmartZT/issues) an.
-- **Funktioniert auf iOS:** Motorrad (Sperren, Entsperren, Sitzbank,
-  Tankdeckel, Ambientelicht, Batteriespannung), Kamera (Videos und Fotos des
-  DVR), Tanken, Garage, Fahrzeugeinstellungen, Einrichtung per QR und
-  Export/Import der Konfiguration.
-- **Auf iOS nicht verfügbar:** Android Auto, das Navigations-HUD, die
-  Bildschirmschutz-Ebene und Widgets auf dem Home-Bildschirm. Wi-Fi Direct
-  gibt es auf iOS nicht, deshalb verbindest du dich in der Einstellungen-App
-  von iOS von Hand mit dem WLAN des DVR; SmartZT zeigt dir Name und Passwort.
-- **Voraussetzungen:** iOS 15 oder neuer (die Bildschirmspiegelung braucht
-  iOS 16 oder neuer), eine Apple-ID (eine kostenlose reicht) und ein Computer
-  mit Windows, macOS oder Linux, um die App zu installieren.
+- Verfügbar sind Moto, Kamera, Kraftstoff, Garage, Fahrzeugeinstellungen, QR-Einrichtung, Import und Export, Bildschirmspiegelung und CarPlay.
+- Android Auto, Navigations-HUD und Wi-Fi Direct sind auf iOS nicht verfügbar. Verbinde das iPhone bei Aufforderung in den Einstellungen mit dem DVR-WLAN. Die iOS-Bildschirmspiegelung unterstützt keine Berührung vom Cockpit aus; die CarPlay-Ansicht auf dem Telefon ist berührbar.
+- Erforderlich ist iOS 15 oder neuer; Bildschirmspiegelung und CarPlay benötigen iOS 16 oder neuer. Für die Installation sind eine Apple-ID und ein Computer erforderlich.
 
 ### Installation auf iPhone oder iPad (Sideloading)
 
@@ -226,6 +207,10 @@ Dieses Repository enthält nicht den Quellcode, sondern nur signierte Builds.
 Englisch, Spanisch, Italienisch, Portugiesisch, Französisch, Deutsch,
 Griechisch, Bulgarisch und Ukrainisch. (Griechisch, Ukrainisch und Bulgarisch
 nutzen die Systemschrift.)
+
+## Danksagung
+
+Danke an **crevi666** für das Testen von CarPlay während der Entwicklung.
 
 ## Haftungsausschluss
 
