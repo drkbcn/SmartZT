@@ -7,6 +7,8 @@
 
 Μια ανεπίσημη εφαρμογή για μοτοσικλέτες Zontes. Συνδέεται με το DVR μέσω Wi-Fi και με τη μονάδα PKE μέσω Bluetooth Low Energy. Λειτουργεί σε Android, iPhone και iPad.
 
+> 🚀 **Έρχεται σύντομα: [OpenLauncher](#έρχεται-σύντομα-openlauncher)**, ένα εντελώς νέο ταμπλό για τη Zontes σας, που εγκαθίσταται από αυτή την εφαρμογή.
+
 | Μοτοσικλέτα | Κάμερα | Καύσιμο | Οθόνη | Ρυθμίσεις | Σχετικά |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-moto.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-camera.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-fuel.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-screen.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-settings.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-about.png" width="130"> |
@@ -47,6 +49,22 @@
   πολύ μία φορά τη μέρα) και σας αφήνει να κατεβάσετε, να αναβάλετε ή να
   παραλείψετε μια έκδοση. Οι **Ρυθμίσεις › Σχετικά** δείχνουν επίσης τις
   σημειώσεις κάθε έκδοσης. Οι εκδόσεις Android δεν λήγουν ποτέ.
+
+## Έρχεται σύντομα: OpenLauncher
+
+<p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
+
+<p align="center">▶️ <b><a href="https://youtu.be/_W7RLz9z7lI">Δείτε το σε δράση στο YouTube</a></b></p>
+
+**Ένα εντελώς νέο ταμπλό για τη Zontes σας, εγκατεστημένο από το SmartZT.** Το OpenLauncher είναι ένα νέο περιβάλλον ανοιχτού κώδικα για την οθόνη TFT της μοτοσικλέτας, γραμμένο από το μηδέν. Δείχνει τα ίδια ζωντανά δεδομένα με την εργοστασιακή οθόνη (ταχύτητα, στροφές, σχέση, καύσιμο, θερμοκρασίες, πίεση ελαστικών, φώτα και προειδοποιήσεις, πρόγραμμα οδήγησης, μερικό χιλιομετρητή), και ό,τι εμφανίζεται στην οθόνη προέρχεται από ένα **skin**, οπότε το ταμπλό μπορεί να έχει την εμφάνιση που θέλετε.
+
+- **Μόνο στη RAM, τίποτα δεν χαλάει.** Τίποτα δεν γράφεται στη μοτοσικλέτα: κλείστε και ανοίξτε τον διακόπτη και επιστρέφει το εργοστασιακό ταμπλό, ακριβώς όπως ήταν.
+- **Εγκαθίσταται από την καρτέλα Οθόνη** μέσω του Wi-Fi της μοτοσικλέτας, σε δευτερόλεπτα. Χωρίς αντιπροσωπεία, χωρίς καλώδια, χωρίς ενημέρωση υλικολογισμικού.
+- **7 ενσωματωμένα skins** (OpenLauncher, Night Line, Twin Dials, Dual View, Cockpit, Race και Break My Wallet (BMW)). Αλλάξτε τα πάνω στη μοτοσικλέτα ή ανεβάστε τα δικά σας από το κινητό.
+- **Τα skins είναι απλά αρχεία**: όργανα, εικόνες, δικές σας γραμματοσειρές, κινούμενα γραφικά, εισαγωγές και εφέ demoscene παλιάς σχολής. Συνοδεύεται από οδηγό για να φτιάξετε το δικό σας.
+- **Επιπλέον**: χρονόμετρο γύρου που ελέγχεται με αναλαμπές της μεγάλης σκάλας (τελευταίος γύρος, καλύτερος γύρος και ζωντανή διαφορά), χρονόμετρο 0–100 km/h, τελική ταχύτητα και παράθυρο με την κάμερα του DVR (ακόμη σε δοκιμή).
+
+Δοκιμάζεται ήδη σε πραγματικές μοτοσικλέτες. Για να μάθετε πότε θα κυκλοφορήσει, ακολουθήστε αυτό το αποθετήριο (**Watch › Custom › Releases**).
 
 ## Android Auto
 

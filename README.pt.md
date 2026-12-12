@@ -7,6 +7,8 @@
 
 Uma aplicação não oficial para motas Zontes. Liga-se ao DVR por Wi-Fi e ao módulo PKE por Bluetooth Low Energy. Funciona em Android, iPhone e iPad.
 
+> 🚀 **Brevemente: [OpenLauncher](#brevemente-openlauncher)**, um painel de instrumentos totalmente novo para a tua Zontes, instalado a partir desta app.
+
 | Mota | Câmara | Combustível | Ecrã | Definições | Sobre |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-moto.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-camera.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-fuel.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-screen.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-settings.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-about.png" width="130"> |
@@ -44,6 +46,22 @@ O tema claro, escuro ou do sistema escolhe-se em **Definições › Tema**.
   máximo uma vez por dia) e permite transferir, adiar ou ignorar uma versão.
   **Definições › Sobre** também mostra as notas de cada versão. As versões
   Android nunca expiram.
+
+## Brevemente: OpenLauncher
+
+<p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
+
+<p align="center">▶️ <b><a href="https://youtu.be/_W7RLz9z7lI">Vê-o em ação no YouTube</a></b></p>
+
+**Um painel totalmente novo para a tua Zontes, instalado a partir do SmartZT.** O OpenLauncher é uma nova interface de código aberto para o ecrã TFT da mota, escrita de raiz. Mostra os mesmos dados em tempo real que o ecrã de origem (velocidade, rotações, mudança engrenada, combustível, temperaturas, pressão dos pneus, luzes e avisos, modo de condução, parcial), e tudo o que aparece no ecrã vem de uma **skin**, por isso o painel pode ter o aspeto que quiseres.
+
+- **Só em RAM, nada para estragar.** Não se grava nada na mota: desliga e volta a ligar a ignição e o painel de origem regressa, exatamente como estava.
+- **Instala-se a partir do separador Ecrã** pelo Wi-Fi da mota, em segundos. Sem concessionário, sem cabos, sem atualizar o firmware.
+- **7 skins incluídas** (OpenLauncher, Night Line, Twin Dials, Dual View, Cockpit, Race e Break My Wallet (BMW)). Muda-as na própria mota ou envia as tuas a partir do telemóvel.
+- **As skins são ficheiros simples**: mostradores, imagens, as tuas próprias fontes, animações, intros e efeitos demoscene à moda antiga. Inclui o guia para criares a tua.
+- **Extras**: cronómetro de voltas controlado com sinais de luzes de máximos (última volta, melhor volta e diferença em tempo real), cronómetro 0–100 km/h, velocidade máxima e uma janela com a câmara do DVR (ainda em testes).
+
+Já está a ser testado em motas reais. Para saberes quando sai, segue este repositório (**Watch › Custom › Releases**).
 
 ## Android Auto
 

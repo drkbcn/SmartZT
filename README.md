@@ -10,6 +10,8 @@ manufacturer's own app with something faster and more reliable. It talks to the
 bike's onboard DVR over Wi-Fi and to its PKE keyless module over Bluetooth Low
 Energy. It runs on Android, iPhone and iPad.
 
+> 🚀 **Coming soon: [OpenLauncher](#coming-soon-openlauncher)**, a whole new dashboard for your Zontes, installed from this app.
+
 | Moto | Camera | Fuel | Screen | Settings | About |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-moto.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-camera.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-fuel.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-screen.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-settings.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-about.png" width="130"> |
@@ -43,6 +45,22 @@ Light, dark or system theme can be chosen in **Settings › Theme**.
 - **Updates** — the app checks this page for new releases (at most once a day)
   and lets you download, postpone or skip a version. **Settings › About** also
   shows the release notes. Android builds never expire.
+
+## Coming soon: OpenLauncher
+
+<p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
+
+<p align="center">▶️ <b><a href="https://youtu.be/_W7RLz9z7lI">Watch it in action on YouTube</a></b></p>
+
+**A whole new dashboard for your Zontes, installed from SmartZT.** OpenLauncher is a new, open-source interface for the bike's TFT dashboard, written from scratch. It shows the same live data as the factory screen (speed, revs, gear, fuel, temperatures, tyre pressures, lights and warnings, ride mode, trip), and everything on screen comes from a **skin**, so the dash can look however you like.
+
+- **RAM only, nothing to break.** Nothing is flashed or written to the bike: switch the ignition off and on and the factory dashboard is back, exactly as it was.
+- **Installed from the Screen tab** over the bike's Wi-Fi, in seconds. No dealer, no cables, no firmware update.
+- **7 skins built in** (OpenLauncher, Night Line, Twin Dials, Dual View, Cockpit, Race and Break My Wallet (BMW)). Change skins on the bike itself, or upload your own from the phone.
+- **Skins are plain files**: gauges, pictures, your own fonts, animations, intros and old-school demoscene effects. The guide to making your own comes with it.
+- **Extras**: a lap timer driven by flashing the high beam (last lap, best lap and live delta), a 0–100 km/h timer, top speed, and a DVR camera window (still in testing).
+
+It is being tested on real bikes right now. To hear when it's out, watch this repository (**Watch › Custom › Releases**).
 
 ## Android Auto
 

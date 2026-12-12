@@ -7,6 +7,8 @@
 
 Неофіційний застосунок для мотоциклів Zontes. Він підключається до DVR через Wi-Fi, а до модуля PKE — через Bluetooth Low Energy. Працює на Android, iPhone та iPad.
 
+> 🚀 **Незабаром: [OpenLauncher](#незабаром-openlauncher)** — зовсім нова приладова панель для вашого Zontes, яка встановлюється з цього застосунку.
+
 | Мотоцикл | Камера | Паливо | Екран | Налаштування | Про додаток |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-moto.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-camera.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-fuel.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-screen.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-settings.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-about.png" width="130"> |
@@ -43,6 +45,22 @@
   ніж раз на день) і дає змогу завантажити, відкласти або пропустити версію.
   **Налаштування › Про додаток** також показує примітки до кожної версії.
   Версії для Android ніколи не закінчуються.
+
+## Незабаром: OpenLauncher
+
+<p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
+
+<p align="center">▶️ <b><a href="https://youtu.be/_W7RLz9z7lI">Подивіться, як він працює, на YouTube</a></b></p>
+
+**Зовсім нова приладова панель для вашого Zontes, встановлена зі SmartZT.** OpenLauncher — це новий інтерфейс з відкритим кодом для TFT-екрана мотоцикла, написаний з нуля. Він показує ті самі дані в реальному часі, що й заводський екран (швидкість, оберти, передача, пальне, температури, тиск у шинах, світло й попередження, режим їзди, поточний пробіг), а все, що на екрані, береться зі **skin**, тож панель може виглядати так, як вам подобається.
+
+- **Лише в RAM, нічого не зламається.** На мотоцикл нічого не записується: вимкніть і ввімкніть запалювання — і заводська панель повернеться точно такою, як була.
+- **Встановлюється з вкладки Екран** через Wi-Fi мотоцикла за лічені секунди. Без дилера, без кабелів, без оновлення прошивки.
+- **7 вбудованих skin** (OpenLauncher, Night Line, Twin Dials, Dual View, Cockpit, Race і Break My Wallet (BMW)). Змінюйте їх просто на мотоциклі або завантажуйте власні з телефона.
+- **Skin — це звичайні файли**: прилади, зображення, власні шрифти, анімації, інтро та ефекти демосцени старої школи. До нього додається посібник зі створення власного.
+- **Додатково**: секундомір кола, яким керують миготінням дальнього світла (останнє коло, найкраще коло та різниця наживо), вимір 0–100 км/год, максимальна швидкість і вікно з камерою DVR (ще тестується).
+
+Зараз його тестують на справжніх мотоциклах. Щоб дізнатися про вихід, стежте за цим репозиторієм (**Watch › Custom › Releases**).
 
 ## Android Auto
 

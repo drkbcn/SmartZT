@@ -7,6 +7,8 @@
 
 Неофициално приложение за мотоциклети Zontes. Свързва се с DVR през Wi-Fi и с PKE модула през Bluetooth Low Energy. Работи на Android, iPhone и iPad.
 
+> 🚀 **Очаквайте скоро: [OpenLauncher](#очаквайте-скоро-openlauncher)** – изцяло ново табло за вашия Zontes, което се инсталира от това приложение.
+
 | Мотоциклет | Камера | Гориво | Екран | Настройки | Относно |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-moto.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-camera.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-fuel.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-screen.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-settings.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-about.png" width="130"> |
@@ -44,6 +46,22 @@
   веднъж на ден) и ви позволява да изтеглите, отложите или пропуснете версия.
   **Настройки › Относно** показва и бележките към всяка версия. Версиите за
   Android никога не изтичат.
+
+## Очаквайте скоро: OpenLauncher
+
+<p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
+
+<p align="center">▶️ <b><a href="https://youtu.be/_W7RLz9z7lI">Вижте го в действие в YouTube</a></b></p>
+
+**Изцяло ново табло за вашия Zontes, инсталирано от SmartZT.** OpenLauncher е нов интерфейс с отворен код за TFT екрана на мотоциклета, написан от нулата. Показва същите данни в реално време като фабричния екран (скорост, обороти, предавка, гориво, температури, налягане в гумите, светлини и предупреждения, режим на каране, дневен пробег), а всичко на екрана идва от **skin**, така че таблото може да изглежда както искате.
+
+- **Само в RAM, нищо не може да се повреди.** В мотоциклета не се записва нищо: изключете и включете запалването и фабричното табло се връща точно както си беше.
+- **Инсталира се от раздела Екран** през Wi-Fi мрежата на мотоциклета, за секунди. Без сервиз, без кабели, без обновяване на фърмуера.
+- **7 вградени skin-а** (OpenLauncher, Night Line, Twin Dials, Dual View, Cockpit, Race и Break My Wallet (BMW)). Сменяйте ги директно на мотоциклета или качете свои от телефона.
+- **Skin-овете са обикновени файлове**: уреди, изображения, ваши шрифтове, анимации, интро и демосцена ефекти от старата школа. Включено е ръководство за създаване на ваш собствен.
+- **Екстри**: хронометър за обиколки, управляван с примигване на дългите светлини (последна обиколка, най-добра обиколка и разлика в реално време), хронометър 0–100 km/h, максимална скорост и прозорец с камерата на DVR (все още в тест).
+
+В момента се тества на истински мотоциклети. За да разберете кога излиза, следете това хранилище (**Watch › Custom › Releases**).
 
 ## Android Auto
 

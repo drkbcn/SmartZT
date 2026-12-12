@@ -7,6 +7,8 @@
 
 Une application non officielle pour les motos Zontes. Elle se connecte au DVR en Wi-Fi et au module PKE en Bluetooth Low Energy. Elle fonctionne sur Android, iPhone et iPad.
 
+> 🚀 **Bientôt : [OpenLauncher](#bientôt--openlauncher)**, un tableau de bord entièrement nouveau pour votre Zontes, installé depuis cette app.
+
 | Moto | Caméra | Carburant | Écran | Réglages | À propos |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-moto.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-camera.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-fuel.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-screen.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-settings.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-about.png" width="130"> |
@@ -46,6 +48,22 @@ Le thème clair, sombre ou système se choisit dans **Réglages › Thème**.
   nouvelles versions (au plus une fois par jour) et vous permet de télécharger,
   reporter ou ignorer une version. **Réglages › À propos** affiche aussi les
   notes de chaque version. Les versions Android n'expirent jamais.
+
+## Bientôt : OpenLauncher
+
+<p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
+
+<p align="center">▶️ <b><a href="https://youtu.be/_W7RLz9z7lI">Voyez-le en action sur YouTube</a></b></p>
+
+**Un tableau de bord entièrement nouveau pour votre Zontes, installé depuis SmartZT.** OpenLauncher est une nouvelle interface open source pour l'écran TFT de la moto, écrite de zéro. Elle affiche les mêmes données en direct que l'écran d'origine (vitesse, régime, rapport engagé, carburant, températures, pression des pneus, feux et voyants, mode de conduite, trajet), et tout ce qui s'affiche vient d'un **skin** : le tableau de bord peut ressembler à ce que vous voulez.
+
+- **Uniquement en RAM, rien à casser.** Rien n'est flashé ni écrit sur la moto : coupez et remettez le contact, et le tableau de bord d'origine revient, exactement comme avant.
+- **S'installe depuis l'onglet Écran** via le Wi-Fi de la moto, en quelques secondes. Pas de concessionnaire, pas de câbles, pas de mise à jour du firmware.
+- **7 skins intégrés** (OpenLauncher, Night Line, Twin Dials, Dual View, Cockpit, Race et Break My Wallet (BMW)). Changez-les directement sur la moto, ou envoyez les vôtres depuis le téléphone.
+- **Les skins sont de simples fichiers** : cadrans, images, vos propres polices, animations, intros et effets demoscene à l'ancienne. Le guide pour créer le vôtre est fourni.
+- **En plus** : un chronomètre au tour piloté par des appels de phare (dernier tour, meilleur tour et écart en direct), un chrono 0–100 km/h, la vitesse maximale et une fenêtre avec la caméra du DVR (encore en test).
+
+Il est en cours d'essai sur de vraies motos. Pour être prévenu de sa sortie, suivez ce dépôt (**Watch › Custom › Releases**).
 
 ## Android Auto
 

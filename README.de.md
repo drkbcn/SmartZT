@@ -7,6 +7,8 @@
 
 Eine inoffizielle App für Zontes-Motorräder. Sie verbindet sich per WLAN mit dem DVR und per Bluetooth Low Energy mit dem PKE-Modul. Sie läuft auf Android, iPhone und iPad.
 
+> 🚀 **Demnächst: [OpenLauncher](#demnächst-openlauncher)**, ein komplett neues Cockpit für Ihre Zontes, installiert mit dieser App.
+
 | Motorrad | Kamera | Tanken | Bildschirm | Einstellungen | Über |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-moto.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-camera.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-fuel.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-screen.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-settings.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-about.png" width="130"> |
@@ -44,6 +46,22 @@ Helles, dunkles oder System-Design wählst du unter **Einstellungen › Design**
   am Tag) und lässt dich eine Version herunterladen, verschieben oder
   überspringen. **Einstellungen › Über** zeigt auch die Versionshinweise.
   Android-Versionen laufen nie ab.
+
+## Demnächst: OpenLauncher
+
+<p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
+
+<p align="center">▶️ <b><a href="https://youtu.be/_W7RLz9z7lI">Sehen Sie es in Aktion auf YouTube</a></b></p>
+
+**Ein komplett neues Cockpit für Ihre Zontes, installiert mit SmartZT.** OpenLauncher ist eine neue Open-Source-Oberfläche für das TFT-Display des Motorrads, von Grund auf neu geschrieben. Es zeigt dieselben Live-Daten wie die Werksanzeige (Geschwindigkeit, Drehzahl, Gang, Tankinhalt, Temperaturen, Reifendruck, Licht- und Warnanzeigen, Fahrmodus, Tageskilometer), und alles auf dem Bildschirm stammt aus einem **Skin**: Das Cockpit kann also so aussehen, wie Sie möchten.
+
+- **Nur im RAM, nichts kann kaputtgehen.** Auf dem Motorrad wird nichts geflasht oder gespeichert: Zündung aus und wieder an, und das Werks-Cockpit ist zurück, genau wie vorher.
+- **Installation über den Tab Bildschirm** per WLAN des Motorrads, in Sekunden. Kein Händler, keine Kabel, kein Firmware-Update.
+- **7 eingebaute Skins** (OpenLauncher, Night Line, Twin Dials, Dual View, Cockpit, Race und Break My Wallet (BMW)). Wechseln Sie sie direkt am Motorrad oder laden Sie eigene vom Handy hoch.
+- **Skins sind einfache Dateien**: Instrumente, Bilder, eigene Schriften, Animationen, Intros und Demoszene-Effekte der alten Schule. Eine Anleitung für eigene Skins ist dabei.
+- **Extras**: eine Rundenzeitmessung per Lichthupe (letzte Runde, beste Runde und Live-Differenz), eine 0–100-km/h-Messung, Höchstgeschwindigkeit und ein Fenster mit der DVR-Kamera (noch im Test).
+
+Es wird gerade auf echten Motorrädern getestet. Wenn Sie erfahren möchten, wann es erscheint, folgen Sie diesem Repository (**Watch › Custom › Releases**).
 
 ## Android Auto
 

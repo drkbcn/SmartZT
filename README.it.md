@@ -7,6 +7,8 @@
 
 Un’app non ufficiale per moto Zontes. Si collega al DVR via Wi-Fi e al modulo PKE via Bluetooth Low Energy. Funziona su Android, iPhone e iPad.
 
+> 🚀 **In arrivo: [OpenLauncher](#in-arrivo-openlauncher)**, un cruscotto completamente nuovo per la tua Zontes, da installare con questa app.
+
 | Moto | Camera | Carburante | Schermo | Impostazioni | Informazioni |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-moto.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-camera.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-fuel.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-screen.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-settings.png" width="130"> | <img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/dark-about.png" width="130"> |
@@ -44,6 +46,22 @@ Il tema chiaro, scuro o di sistema si sceglie in **Impostazioni › Tema**.
   massimo una volta al giorno) e ti permette di scaricarle, rimandarle o
   saltarle. **Impostazioni › Informazioni** mostra anche le note di ogni
   versione. Le versioni Android non scadono mai.
+
+## In arrivo: OpenLauncher
+
+<p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
+
+<p align="center">▶️ <b><a href="https://youtu.be/_W7RLz9z7lI">Guardalo in azione su YouTube</a></b></p>
+
+**Un cruscotto completamente nuovo per la tua Zontes, installato da SmartZT.** OpenLauncher è una nuova interfaccia open source per il display TFT della moto, scritta da zero. Mostra gli stessi dati in tempo reale dello schermo di fabbrica (velocità, giri, marcia, carburante, temperature, pressione degli pneumatici, luci e spie, modalità di guida, parziale) e tutto ciò che appare sullo schermo viene da una **skin**, quindi il cruscotto può avere l'aspetto che preferisci.
+
+- **Solo in RAM, niente da rompere.** Sulla moto non viene scritto nulla: spegni e riaccendi il quadro e torna il cruscotto di fabbrica, esattamente com'era.
+- **Si installa dalla scheda Schermo** tramite il Wi-Fi della moto, in pochi secondi. Niente concessionario, niente cavi, nessun aggiornamento del firmware.
+- **7 skin incluse** (OpenLauncher, Night Line, Twin Dials, Dual View, Cockpit, Race e Break My Wallet (BMW)). Cambiale direttamente sulla moto o carica le tue dal telefono.
+- **Le skin sono semplici file**: strumenti, immagini, i tuoi font, animazioni, intro ed effetti demoscene vecchia scuola. Include la guida per crearne una tua.
+- **Extra**: un cronometro sul giro comandato dal lampeggio degli abbaglianti (ultimo giro, giro migliore e distacco in tempo reale), un cronometro 0–100 km/h, la velocità massima e una finestra con la telecamera del DVR (ancora in fase di test).
+
+È già in prova su moto reali. Per sapere quando esce, segui questo repository (**Watch › Custom › Releases**).
 
 ## Android Auto
 
