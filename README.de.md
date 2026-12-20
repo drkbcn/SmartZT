@@ -7,7 +7,7 @@
 
 Eine inoffizielle App für Zontes-Motorräder. Sie verbindet sich per WLAN mit dem DVR und per Bluetooth Low Energy mit dem PKE-Modul. Sie läuft auf Android, iPhone und iPad.
 
-> 🚀 **Demnächst: [OpenLauncher](#demnächst-openlauncher)**, ein komplett neues Cockpit für Ihre Zontes, installiert mit dieser App.
+> 🚀 **Jetzt verfügbar: [OpenLauncher](#openlauncher)**, ein komplett neues Cockpit für Ihre Zontes, installiert mit dieser App.
 
 | Motorrad | Kamera | Tanken | Bildschirm | Einstellungen | Über |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -47,7 +47,7 @@ Helles, dunkles oder System-Design wählst du unter **Einstellungen › Design**
   überspringen. **Einstellungen › Über** zeigt auch die Versionshinweise.
   Android-Versionen laufen nie ab.
 
-## Demnächst: OpenLauncher
+## OpenLauncher
 
 <p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
 
@@ -61,7 +61,7 @@ Helles, dunkles oder System-Design wählst du unter **Einstellungen › Design**
 - **Skins sind einfache Dateien**: Instrumente, Bilder, eigene Schriften, Animationen, Intros und Demoszene-Effekte der alten Schule. Eine Anleitung für eigene Skins ist dabei.
 - **Extras**: eine Rundenzeitmessung per Lichthupe (letzte Runde, beste Runde und Live-Differenz), eine 0–100-km/h-Messung, Höchstgeschwindigkeit und ein Fenster mit der DVR-Kamera (noch im Test).
 
-Es wird gerade auf echten Motorrädern getestet. Wenn Sie erfahren möchten, wann es erscheint, folgen Sie diesem Repository (**Watch › Custom › Releases**).
+**Es hält sich selbst aktuell.** SmartZT sucht höchstens einmal täglich nach einem neuen OpenLauncher, lädt ihn einmal herunter und prüft seine SHA-256-Prüfsumme, bevor er an das Cockpit gesendet wird; gibt es eine neuere Version, wird nie eine veraltete gesendet. Der Bildschirm zeigt die installierte Version und die Neuerungen. Beim ersten Mal müssen Sie einen Haftungsausschluss lesen und akzeptieren: OpenLauncher ist für Tests auf geschlossenem Gelände gedacht, nicht für öffentliche Straßen, und wird wie besehen bereitgestellt. Binärdateien, Skins und vollständige Bedingungen: [OpenLauncher_ZT](https://github.com/drkbcn/OpenLauncher_ZT).
 
 ## Android Auto
 

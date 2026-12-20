@@ -7,7 +7,7 @@
 
 Un’app non ufficiale per moto Zontes. Si collega al DVR via Wi-Fi e al modulo PKE via Bluetooth Low Energy. Funziona su Android, iPhone e iPad.
 
-> 🚀 **In arrivo: [OpenLauncher](#in-arrivo-openlauncher)**, un cruscotto completamente nuovo per la tua Zontes, da installare con questa app.
+> 🚀 **Già disponibile: [OpenLauncher](#openlauncher)**, un cruscotto completamente nuovo per la tua Zontes, da installare con questa app.
 
 | Moto | Camera | Carburante | Schermo | Impostazioni | Informazioni |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -47,7 +47,7 @@ Il tema chiaro, scuro o di sistema si sceglie in **Impostazioni › Tema**.
   saltarle. **Impostazioni › Informazioni** mostra anche le note di ogni
   versione. Le versioni Android non scadono mai.
 
-## In arrivo: OpenLauncher
+## OpenLauncher
 
 <p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
 
@@ -61,7 +61,7 @@ Il tema chiaro, scuro o di sistema si sceglie in **Impostazioni › Tema**.
 - **Le skin sono semplici file**: strumenti, immagini, i tuoi font, animazioni, intro ed effetti demoscene vecchia scuola. Include la guida per crearne una tua.
 - **Extra**: un cronometro sul giro comandato dal lampeggio degli abbaglianti (ultimo giro, giro migliore e distacco in tempo reale), un cronometro 0–100 km/h, la velocità massima e una finestra con la telecamera del DVR (ancora in fase di test).
 
-È già in prova su moto reali. Per sapere quando esce, segui questo repository (**Watch › Custom › Releases**).
+**Si aggiorna da solo.** SmartZT cerca un nuovo OpenLauncher al massimo una volta al giorno, lo scarica una sola volta e verifica il checksum SHA-256 prima di inviarlo al cruscotto; se esiste una versione più recente, non viene mai inviata una obsoleta. La schermata mostra la versione installata e le novità. La prima volta devi leggere e accettare un'esclusione di responsabilità: OpenLauncher è per prove su circuito chiuso, non per la strada pubblica, ed è fornito così com'è. Binari, skin e condizioni complete: [OpenLauncher_ZT](https://github.com/drkbcn/OpenLauncher_ZT).
 
 ## Android Auto
 

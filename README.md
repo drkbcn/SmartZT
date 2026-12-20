@@ -10,7 +10,7 @@ manufacturer's own app with something faster and more reliable. It talks to the
 bike's onboard DVR over Wi-Fi and to its PKE keyless module over Bluetooth Low
 Energy. It runs on Android, iPhone and iPad.
 
-> 🚀 **Coming soon: [OpenLauncher](#coming-soon-openlauncher)**, a whole new dashboard for your Zontes, installed from this app.
+> 🚀 **Available now: [OpenLauncher](#openlauncher)**, a whole new dashboard for your Zontes, installed from this app.
 
 | Moto | Camera | Fuel | Screen | Settings | About |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -46,7 +46,7 @@ Light, dark or system theme can be chosen in **Settings › Theme**.
   and lets you download, postpone or skip a version. **Settings › About** also
   shows the release notes. Android builds never expire.
 
-## Coming soon: OpenLauncher
+## OpenLauncher
 
 <p align="center"><a href="https://youtu.be/_W7RLz9z7lI"><img src="https://raw.githubusercontent.com/drkbcn/SmartZT/main/screenshots/openlauncher.png" width="820" alt="OpenLauncher skins"></a></p>
 
@@ -60,7 +60,7 @@ Light, dark or system theme can be chosen in **Settings › Theme**.
 - **Skins are plain files**: gauges, pictures, your own fonts, animations, intros and old-school demoscene effects. The guide to making your own comes with it.
 - **Extras**: a lap timer driven by flashing the high beam (last lap, best lap and live delta), a 0–100 km/h timer, top speed, and a DVR camera window (still in testing).
 
-It is being tested on real bikes right now. To hear when it's out, watch this repository (**Watch › Custom › Releases**).
+**It keeps itself up to date.** SmartZT checks for a new OpenLauncher at most once a day, downloads it once and verifies its SHA-256 checksum before sending it to the dash; an out-of-date version is never sent when a newer one exists. The screen shows the installed version and what's new. The first time, you must read and accept a disclaimer: OpenLauncher is for testing on a closed circuit, not for public roads, and is provided as is. Binaries, skins and the full terms: [OpenLauncher_ZT](https://github.com/drkbcn/OpenLauncher_ZT).
 
 ## Android Auto
 
